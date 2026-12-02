@@ -4,9 +4,9 @@ Aplicación web desarrollada con React, TypeScript y Vite para consultar cotizac
 
 La aplicación permite consultar Bitcoin, Ethereum y Solana mediante la API de CoinGecko.
 
-**Aplicación publicada:** https://pulso-abierto-react.vercel.app
+**Aplicación publicada:** https://pulso-abierto-react-taupe.vercel.app/
 
-**Repositorio GitHub:** https://github.com/locodkno78/pulso-abierto-react
+**Repositorio GitHub:** https://github.com/erazume-hash/pulso-abierto-react
 
 ## Tecnologías utilizadas
 
@@ -31,7 +31,7 @@ La aplicación permite consultar Bitcoin, Ethereum y Solana mediante la API de C
 Clonar el repositorio:
 
 ```bash
-git clone https://github.com/locodkno78/pulso-abierto-react.git
+git clone https://github.com/erazume-hash/pulso-abierto-react.git
 ```
 
 Ingresar a la carpeta del proyecto:
@@ -120,7 +120,7 @@ Luego de la modificación se verificó que no hubiera errores de TypeScript. Tam
 
 La aplicación se encuentra publicada en Vercel:
 
-https://pulso-abierto-react.vercel.app
+https://pulso-abierto-react-taupe.vercel.app/
 
 El proyecto utiliza la integración con GitHub para mantener el despliegue actualizado a partir de los cambios enviados al repositorio.
 
@@ -130,9 +130,10 @@ La configuración actual del proyecto no requiere variables de entorno para su e
 
 ## Verificación final
 
-- [ ] Pruebas automatizadas ejecutadas correctamente.
-- [ ] Build productivo generado correctamente.
-- [ ] Preview de producción comprobado.
-- [ ] Despliegue realizado en Vercel.
-- [ ] URL pública verificada.
-- [ ] Fecha de verificación: pendiente de completar.
+- [x] Pruebas automatizadas ejecutadas correctamente.
+- [x] Build productivo generado correctamente.
+- [x] Lint ejecutado correctamente.
+- [x] Preview de producción comprobado.
+- [x] Despliegue realizado en Vercel.
+- [x] URL pública verificada.
+- Fecha de verificación: 02/12/2026.
